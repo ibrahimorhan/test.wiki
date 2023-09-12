@@ -1,4 +1,4 @@
-# Welcome to the TeamCity Project Wiki
+# Tankfinder Teamcity Pipeline
 
 This wiki provides documentation for both users and developers of the TeamCity project. Please select the guide you need:
 
